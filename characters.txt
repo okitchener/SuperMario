@@ -1,0 +1,4 @@
+1|luigi|brother
+2|wario|enemy 
+3|peach|lover
+
